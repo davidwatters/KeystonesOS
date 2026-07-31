@@ -1,0 +1,11 @@
+{
+  "name": "KeystonesOS",
+  "short_name": "KeystonesOS",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#101318",
+  "theme_color": "#101318",
+  "description": "Moonraker and Klipper tablet interface",
+  "orientation": "landscape-primary",
+  "prefer_related_applications": false
+}

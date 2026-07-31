@@ -1,0 +1,26 @@
+name: keystones_os
+description: KeystonesOS printer control platform for Klipper and Moonraker.
+publish_to: none
+version: 1.0.2+3
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  file_picker: ^11.0.2
+  shared_preferences: ^2.3.3
+  web_socket_channel: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/keystonesos_icon.png
+    - assets/branding/keystonesos_mark.png
